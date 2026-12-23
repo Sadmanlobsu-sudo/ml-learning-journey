@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.key
+*.pem
+
+# Large Datasets & Model Weights (keep small sample data/configs if needed)
+data/raw/
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.onnx
