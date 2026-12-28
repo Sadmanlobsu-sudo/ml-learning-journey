@@ -29,8 +29,11 @@ Use this file to log short session notes, what you implemented, array/tensor sha
 ## Phase 01 — Foundations
 **Status:** IN PROGRESS ⏳
 
+- [x] Targeted Python revision (freeCodeCamp) — [`Python_fundamentals_1.ipynb`](./01-foundations/Python_fundamentals_1.ipynb)
 - [x] NumPy beginner tutorial (Keith Galli / freeCodeCamp) — [`Numpy_fundamentals_1.ipynb`](./01-foundations/Numpy_fundamentals_1.ipynb)
-- [ ] *Python Data Science Handbook* (Jake VanderPlas) — NumPy, Pandas, & Matplotlib sections + practice notes
+- [x] *Python Data Science Handbook* (Jake VanderPlas) — Chapter 2: NumPy (`NumPy_fundamentals_2` & `3`) — [`Numpy_fundamentals_2.ipynb`](./01-foundations/Numpy_fundamentals_2.ipynb), [`Numpy_fundamentals_3.ipynb`](./01-foundations/Numpy_fundamentals_3.ipynb)
+- [x] Handpicked `numpy-100` practice (`rougier/numpy-100`, 15 core exercises) — [`Numpy_fundamentals_4.ipynb`](./01-foundations/Numpy_fundamentals_4.ipynb)
+- [ ] *Python Data Science Handbook* (Jake VanderPlas) — Pandas & Matplotlib sections + practice notes
 - [ ] Matplotlib beginner handout — figures/axes, subplots, sigmoid & loss plots
 - [ ] Math lane — 3Blue1Brown *Essence of Linear Algebra* & *Essence of Calculus* (key topics + NumPy examples)
 - [ ] **Phase 1 Exit Project (Notebook A):** Explore and clean a real tabular dataset with Pandas
@@ -38,7 +41,38 @@ Use this file to log short session notes, what you implemented, array/tensor sha
 
 ---
 
+## Future Planning (Post-NumPy Roadmap)
+
+Now that core NumPy mechanics (shapes, slicing, views vs. copies, broadcasting, masking, ufuncs, `out=` buffers, and matrix multiplication) are solid, stop grinding the remaining `numpy-100` puzzles and transition directly toward ML:
+
+1. **Finish Phase 1 Data & Visualization (Next Immediate Step):**
+   - Work through *Python Data Science Handbook* Chapters 3 (Pandas) & 4 (Matplotlib) alongside the Matplotlib beginner handout.
+   - Pair with 3Blue1Brown (*Essence of Linear Algebra* & *Essence of Calculus*) by coding small visual NumPy/Matplotlib demos.
+2. **Ship Phase 1 Exit Projects:**
+   - **Notebook A:** Clean and explore a real tabular dataset end-to-end in Pandas.
+   - **Notebook B:** Plot ML-relevant functions (sigmoid, ReLU, loss curves), vector/matrix transforms, and dataset distributions with NumPy + Matplotlib.
+3. **Move to Phase 2 — Classical ML (`02-classical-ml/`):**
+   - Train/validation/test splits, linear & logistic regression, regularization, decision trees, ensembles, and proper evaluation baselines with `scikit-learn`.
+4. **Bridge into Phase 3 — Neural Networks from Scratch (`03-neural-networks-from-scratch/`):**
+   - Revisit `numpy-tutorials` (`tutorial-deep-learning-on-mnist.md`) to build a pure-NumPy MNIST classifier, then expand into modular layers, activations, losses, and backprop before moving to PyTorch (Phase 4).
+
+---
+
 ## Log
+
+### 2026-12-29 — Phase 1: Handpicked `numpy-100` Practice & Pivot Toward ML
+- **What I did:** Created and documented `01-foundations/Numpy_fundamentals_4.ipynb` with 15 handpicked exercises from Nicolas P. Rougier's [`rougier/numpy-100`](https://github.com/rougier/numpy-100) repository—covering strided slicing & `np.tile`, fancy border indexing, `np.diag`, `np.unravel_index`, structured RGBA `dtype`s, $Z$-score normalization, `@` matrix multiplication, rounding/truncation semantics, `np.datetime64`, in-place `out=` memory buffers, `np.fromiter`, `np.add.reduce`, `np.allclose` vs `np.array_equal`, and `flags.writeable = False`.
+- **Decision:** Stopping `numpy-100` at these 15 core problems instead of completing all 100, as the 80/20 NumPy skills needed for ML are covered.
+- **Next step:** Move on to Pandas & Matplotlib (*Python Data Science Handbook* Chapters 3–4) and the Phase 1 exit notebooks.
+
+### 2026-12-27 to 2026-12-28 — Phase 1: NumPy Part 3 (Ufuncs, Fancy Indexing & Vectorized $k$-NN)
+- **What I did:** Completed `01-foundations/Numpy_fundamentals_3.ipynb` from *Python Data Science Handbook* Ch. 2 using `Seattle2014.csv` (`.reduce`, `.accumulate`, `.outer`, NaN-safe aggregations, boolean masks & bitwise operators, fancy indexing, and vectorized $k$-Nearest Neighbors via `np.argpartition`), plus broadcasting notes with video credits.
+
+### 2026-12-25 — Phase 1: NumPy Part 2 (Views, Broadcasting & Boolean Masks)
+- **What I did:** Completed `01-foundations/Numpy_fundamentals_2.ipynb` from *Python Data Science Handbook* Ch. 2 using `president_heights.csv` and `Seattle2014.csv` (PRNG seeding, array views vs. `.copy()`, reshaping & `np.newaxis`, concatenation/splitting, `%timeit` ufunc benchmarks, aggregations, 1D/2D broadcasting, mean-centering, and boolean masking).
+
+### 2026-12-24 (Late Evening) — Phase 1: Targeted Python Revision
+- **What I did:** Completed and polished `01-foundations/Python_fundamentals_1.ipynb` (freeCodeCamp Python Programming Fundamentals: types, list slicing, f-strings, booleans, conditionals, functions & scope).
 
 ### 2026-12-24 (Evening) — Phase 1: NumPy Fundamentals Complete
 - **What I did:** Completed Keith Galli's NumPy beginner tutorial and pushed `01-foundations/Numpy_fundamentals_1.ipynb` (array attributes, 2D/3D slicing, initialization, submatrix replacement, elementwise math, `np.matmul`).
