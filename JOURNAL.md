@@ -33,6 +33,7 @@ Use this file to log short session notes, what you implemented, array/tensor sha
 - [x] NumPy beginner tutorial (Keith Galli / freeCodeCamp) — [`Numpy_fundamentals_1.ipynb`](./01-foundations/Numpy_fundamentals_1.ipynb)
 - [x] *Python Data Science Handbook* (Jake VanderPlas) — Chapter 2: NumPy (`NumPy_fundamentals_2` & `3`) — [`Numpy_fundamentals_2.ipynb`](./01-foundations/Numpy_fundamentals_2.ipynb), [`Numpy_fundamentals_3.ipynb`](./01-foundations/Numpy_fundamentals_3.ipynb)
 - [x] Handpicked `numpy-100` practice (`rougier/numpy-100`, 15 core exercises) — [`Numpy_fundamentals_4.ipynb`](./01-foundations/Numpy_fundamentals_4.ipynb)
+- [x] `numpy-tutorials` SVD image compression (2D grayscale + batched 3D RGB) — [`Numpy_fundamentals_5.ipynb`](./01-foundations/Numpy_fundamentals_5.ipynb)
 - [ ] *Python Data Science Handbook* (Jake VanderPlas) — Pandas & Matplotlib sections + practice notes
 - [ ] Matplotlib beginner handout — figures/axes, subplots, sigmoid & loss plots
 - [ ] Math lane — 3Blue1Brown *Essence of Linear Algebra* & *Essence of Calculus* (key topics + NumPy examples)
@@ -59,6 +60,10 @@ Now that core NumPy mechanics (shapes, slicing, views vs. copies, broadcasting, 
 ---
 
 ## Log
+
+### 2026-12-30 — Phase 1: NumPy Part 5 (SVD Image Compression — 2D Grayscale & Batched 3D RGB)
+- **What I did:** Inspired by [NumPy Tutorials (`tutorial-svd.md`)](https://numpy.org/numpy-tutorials/content/tutorial-svd.html), built `01-foundations/Numpy_fundamentals_5.ipynb` using a custom image (`data/mitsuri_kanroji.jpg`), Rec. 709 luminance conversion, singular-value spectrum plotting, cumulative energy ($s^2$) rank selection (`95%`, `99%`, `99.9%` via `np.searchsorted`), 2D grayscale reconstruction, and batched 3D RGB SVD reconstruction (`np.transpose`, `keepdims=True`, `None` broadcasting, and batched `@`).
+- **Next step:** Move on to Pandas & Matplotlib (*Python Data Science Handbook* Chapters 3–4) and the Phase 1 exit notebooks.
 
 ### 2026-12-29 — Phase 1: Handpicked `numpy-100` Practice & Pivot Toward ML
 - **What I did:** Created and documented `01-foundations/Numpy_fundamentals_4.ipynb` with 15 handpicked exercises from Nicolas P. Rougier's [`rougier/numpy-100`](https://github.com/rougier/numpy-100) repository—covering strided slicing & `np.tile`, fancy border indexing, `np.diag`, `np.unravel_index`, structured RGBA `dtype`s, $Z$-score normalization, `@` matrix multiplication, rounding/truncation semantics, `np.datetime64`, in-place `out=` memory buffers, `np.fromiter`, `np.add.reduce`, `np.allclose` vs `np.array_equal`, and `flags.writeable = False`.
